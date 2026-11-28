@@ -102,7 +102,7 @@ incidente, consulta por código, gestión administrativa y visualización geogr�
 ## 6. Estructura del repositorio
 
 ```
-GRIU-gestion-incidentes-urbanos/
+Proyecto-GRIU/
 ├── README.md                  Este archivo
 ├── LICENSE                    Condiciones de uso y autoría
 ├── .gitignore                 Exclusiones de archivos temporales y credenciales
