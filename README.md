@@ -162,7 +162,6 @@ mediante un prototipo que demuestra la integración de sus componentes.
 |---|---|---|
 | Documento maestro final | Informe consolidado del proyecto (202 páginas, anexos A–I) | `docs/Fase5_DocumentoMaestro_GRIU_Proyecto1_72.pdf` |
 | Artículo IEEE | Artículo científico de 6 páginas y 29 referencias | [OneDrive](https://unadvirtualedu-my.sharepoint.com/:b:/g/personal/afleonz_unadvirtual_edu_co/IQBmYCEmTSrKRKWECw5Tzrd2ATdy7v_-6hbjaUH-sdOptfo?e=oAESnZ) |
-| Presentación de sustentación | 11 diapositivas con la plantilla institucional UNAD | Disponible en la carpeta de la Fase 5 |
 | Video de sustentación | 8:49, con los tres integrantes | https://youtu.be/SuR8n4LxRaw |
 
 El documento maestro y el artículo conservan la misma numeración de figuras,
