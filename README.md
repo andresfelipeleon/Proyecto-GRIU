@@ -3,8 +3,12 @@
 Plataforma web híbrida para la radicación anónima, el seguimiento y la gestión
 administrativa de incidentes urbanos en Neiva (Huila, Colombia).
 
-**Nivel de madurez:** TRL 5 · **Fase 4** · Curso Proyecto de Grado (202016907_72) ·
+**Nivel de madurez:** TRL 5 · **Fase 5** · Curso Proyecto de Grado (202016907_72) ·
 Universidad Nacional Abierta y a Distancia (UNAD) · 2026
+
+Este repositorio conserva los entregables de la **Fase 4** (prototipo interactivo)
+y reúne los de la **Fase 5** (documento maestro final, artículo IEEE y
+sustentación).
 
 ---
 
@@ -92,12 +96,21 @@ frames** que incluyen pantallas, modales y estados de interacción.
 4. **Leer el territorio:** sección 06 → mapa de calor e indicadores agregados.
 5. **Exportar:** sección 11 → copiar reportes o descargar PDF/Excel.
 
-## 5. Video demostrativo
+## 5. Videos
 
-**Enlace:** https://youtu.be/oQZq4o5fSys · Duración máxima: 10 minutos · Cámaras encendidas
+### 5.1 Video demostrativo (Fase 4)
+
+**Enlace:** https://youtu.be/oQZq4o5fSys · Duración: 10:01 · Cámaras encendidas
 
 Presenta el manejo y las funciones principales del prototipo: radicación de un
 incidente, consulta por código, gestión administrativa y visualización geográfica.
+
+### 5.2 Video de sustentación (Fase 5)
+
+**Enlace:** https://youtu.be/SuR8n4LxRaw · Duración: 8:49 · Cámaras encendidas
+
+Sustentación del proyecto ante el jurado, con la participación de los tres
+integrantes y el recorrido por los diez bloques de la presentación institucional.
 
 ## 6. Estructura del repositorio
 
@@ -106,8 +119,9 @@ Proyecto-GRIU/
 ├── README.md                  Este archivo
 ├── LICENSE                    Condiciones de uso y autoría
 ├── .gitignore                 Exclusiones de archivos temporales y credenciales
-├── docs/                      Informe final
-│   └── Fase4_DocumentoMaestro_GRIU_Proyecto1_72.pdf
+├── docs/                      Informes finales
+│   ├── Fase4_DocumentoMaestro_GRIU_Proyecto1_72.pdf
+│   └── Fase5_DocumentoMaestro_GRIU_Proyecto1_72.pdf
 ├── src/                       Material del prototipo
 │   └── Proyecto GRIU 2.0.fig  Exportación del archivo de Figma
 ├── data/                      Datos del diagnóstico
@@ -122,7 +136,12 @@ Proyecto-GRIU/
     └── video/                 Enlace al video demostrativo
 ```
 
+El artículo IEEE y la presentación de sustentación se detallan en la sección 8.
+
 ## 7. Alcance y nivel TRL 5
+
+Esta sección describe el alcance del prototipo construido en la **Fase 4**, que se
+conserva como base del cierre de la **Fase 5**.
 
 El incremento de la Fase 4 es un **prototipo funcional e interactivo de alta
 fidelidad**, no una implementación codificada. La decisión es coherente con la
@@ -137,7 +156,20 @@ mediante un prototipo que demuestra la integración de sus componentes.
   aceptación BDD verificado sobre el flujo, validaciones visibles en la interfaz,
   recorrido sin interrupciones y evidencia archivada en este repositorio.
 
-## 8. Limitaciones declaradas
+## 8. Entregables de la Fase 5
+
+| Entregable | Descripción | Enlace |
+|---|---|---|
+| Documento maestro final | Informe consolidado del proyecto (202 páginas, anexos A–I) | `docs/Fase5_DocumentoMaestro_GRIU_Proyecto1_72.pdf` |
+| Artículo IEEE | Artículo científico de 6 páginas y 29 referencias | [OneDrive](https://unadvirtualedu-my.sharepoint.com/:b:/g/personal/afleonz_unadvirtual_edu_co/IQBmYCEmTSrKRKWECw5Tzrd2ATdy7v_-6hbjaUH-sdOptfo?e=oAESnZ) |
+| Presentación de sustentación | 11 diapositivas con la plantilla institucional UNAD | Disponible en la carpeta de la Fase 5 |
+| Video de sustentación | 8:49, con los tres integrantes | https://youtu.be/SuR8n4LxRaw |
+
+El documento maestro y el artículo conservan la misma numeración de figuras,
+tablas y referencias; el artículo resume el maestro sin alterar las cifras del
+diagnóstico ni de la validación.
+
+## 9. Limitaciones declaradas
 
 - No es un despliegue en producción ni una prueba en entorno operativo.
 - No incluye persistencia real en base de datos: el alcance de la fase se concentra
@@ -148,7 +180,7 @@ mediante un prototipo que demuestra la integración de sus componentes.
 - La prueba con usuarios y la aplicación del cuestionario SUS (Brooke, 1996)
   corresponden al **TRL 6**, junto con la implementación codificada.
 
-## 9. Licencia
+## 10. Licencia
 
 Contenido académico bajo **Creative Commons Atribución-NoComercial-CompartirIgual
 4.0 Internacional (CC BY-NC-SA 4.0)**. Ver [LICENSE](LICENSE).
@@ -158,5 +190,5 @@ Contenido académico bajo **Creative Commons Atribución-NoComercial-CompartirIg
 **Cómo citar este repositorio**
 
 > León Zuleta, A. F., Irreño Marín, M. I., & Durán Suárez, C. (2026). *GRIU:
-> Gestión de Reportes de Incidentes Urbanos* [Prototipo interactivo y repositorio
-> documental]. Universidad Nacional Abierta y a Distancia.
+> Gestión de Reportes de Incidentes Urbanos* [Prototipo interactivo, documento
+> maestro y artículo científico]. Universidad Nacional Abierta y a Distancia.
